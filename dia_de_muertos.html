@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Día de Muertos</title>
+    <style>
+
+        /* ----- ESTILO GENERAL ----- */
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            animation: fadeIn 2s ease-in-out;
+
+            /* FONDO CON DEGRADADO ANIMADO */
+            background: linear-gradient(120deg, #ffe6d9, #ffeedd, #fff6e8);
+            background-size: 300% 300%;
+            animation: fondoMovimiento 12s ease infinite;
+        }
+
+        /* ----- ANIMACIÓN DE FONDO ----- */
+        @keyframes fondoMovimiento {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Fade-in general */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Animación de flotación para los títulos */
+        @keyframes flotar {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+            100% { transform: translateY(0); }
+        }
+
+        /* ----- MENÚ ----- */
+        nav {
+            background-color: #a27bb5;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0px 2px 8px #b89cc8;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f7e9b5;
+        }
+
+        /* ----- ENCABEZADO ----- */
+        header {
+            background-color: #dba27b;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 48px;
+            animation: flotar 4s infinite ease-in-out;
+        }
+
+        .contenido {
+            padding: 30px;
+        }
+
+        h2 {
+            color: #ad5f63;
+            font-size: 30px;
+            animation: flotar 5s infinite ease-in-out;
+        }
+
+        p, ul {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        /* ----- SECCIONES ----- */
+        .seccion {
+            background-color: #fff8f1;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0px 0px 12px #e3c9aa;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        footer {
+            background-color: #a27bb5;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- MENÚ -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#historia">Historia</a></li>
+            <li><a href="#ofrenda">Ofrenda</a></li>
+            <li><a href="#simbolos">Símbolos</a></li>
+        </ul>
+    </nav>
+
+    <!-- ENCABEZADO -->
+    <header id="inicio">
+        <h1>Día de Muertos</h1>
+        <p>Una celebración llena de tradición, amor y memoria</p>
+    </header>
+
+    <div class="contenido">
+
+        <!-- HISTORIA -->
+        <div class="seccion" id="historia">
+            <h2>Historia del Día de Muertos</h2>
+            <p>
+                El Día de Muertos tiene más de tres mil años de historia. Las culturas originarias de México
+                celebraban la vida y la muerte como parte de un mismo ciclo. Para ellos, morir no era desaparecer:
+                era continuar en otro plano espiritual.
+            </p>
+            <p>
+                Con la llegada de los españoles, las costumbres indígenas se mezclaron con tradiciones europeas,
+                creando la festividad que conocemos hoy. En 2008 fue reconocida como Patrimonio Cultural Inmaterial
+                de la Humanidad por su enorme valor simbólico y cultural.
+            </p>
+        </div>
+
+        <!-- OFRENDA -->
+        <div class="seccion" id="ofrenda">
+            <h2>Elementos de la Ofrenda</h2>
+            <p>
+                Cada elemento de la ofrenda tiene un significado especial que honra la memoria de los seres queridos.
+            </p>
+            <ul>
+                <li><strong>Velas:</strong> Iluminan el camino de las almas.</li>
+                <li><strong>Cempasúchil:</strong> Su aroma guía desde el más allá.</li>
+                <li><strong>Comida:</strong> Para compartir aquello que amaban.</li>
+                <li><strong>Agua:</strong> Representa la pureza y calma su sed.</li>
+                <li><strong>Papel picado:</strong> Representa el viento y la alegría.</li>
+                <li><strong>Pan de muerto:</strong> Significa el ciclo de la vida.</li>
+            </ul>
+        </div>
+
+        <!-- SÍMBOLOS -->
+        <div class="seccion" id="simbolos">
+            <h2>Símbolos del Día de Muertos</h2>
+            <p>
+                La festividad está llena de símbolos que expresan la relación entre la vida, la muerte y el recuerdo.
+            </p>
+            <ul>
+                <li><strong>La Catrina:</strong> Representa la igualdad ante la muerte.</li>
+                <li><strong>Calaveritas:</strong> Expresan humor y aceptación.</li>
+                <li><strong>Copal:</strong> Limpia y purifica el ambiente.</li>
+                <li><strong>Arcos florales:</strong> Simbolizan la entrada al mundo espiritual.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Página creada para tarea — Día de Muertos © 2025</p>
+    </footer>
+
+</body>
+</html>
+
+
